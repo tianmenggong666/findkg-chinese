@@ -1,4 +1,4 @@
-# FindKG-Chinese (FinDKG-zh)
+# FinDKG-zh
 **中文金融时序知识图谱数据集 | 基于FindKG的垂直领域定制版**
 
 ## 📌 项目描述
